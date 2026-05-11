@@ -1,0 +1,33 @@
+{
+  "weeks": [
+    {
+      "name": "Week 7-19 to 7-25",
+      "problems": [
+        {
+          "id": "0200",
+          "title": "Number of Islands",
+          "difficulty": "medium",
+          "tags": ["BFS", "DFS", "graph", "grid"],
+          "notes": "Week 7-19 to 7-25/0200 - Number of Islands - M/Notes.txt",
+          "solution": "Week 7-19 to 7-25/0200 - Number of Islands - M/Solution.py"
+        },
+        {
+          "id": "0202",
+          "title": "Happy Number",
+          "difficulty": "easy",
+          "tags": ["math", "hash-set", "cycle-detection"],
+          "notes": "Week 7-19 to 7-25/0202 - Happy Number - E/Notes.txt",
+          "solution": "Week 7-19 to 7-25/0202 - Happy Number - E/Solution.py"
+        },
+        {
+          "id": "1480",
+          "title": "Running Sum of 1d Array",
+          "difficulty": "easy",
+          "tags": ["array", "prefix-sum", "dynamic"],
+          "notes": "Week 7-19 to 7-25/1480 - Running Sum of 1d Array - E/Notes.txt",
+          "solution": "Week 7-19 to 7-25/1480 - Running Sum of 1d Array - E/Solution.py"
+        }
+      ]
+    }
+  ]
+}

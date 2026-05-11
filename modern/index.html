@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Modern walkthrough hub for the leetcode-problems legacy repo." />
+  <title>Leetcode Problems — Legacy Rebuild</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora"></div>
+  <header class="hero">
+    <p class="eyebrow">Legacy Rebuild · Modernized Surface</p>
+    <h1>Leetcode Problems Dashboard</h1>
+    <p>Rebuild of the legacy notebook with searchable, skimmable problem cards while keeping every original file in place.</p>
+    <div class="actions">
+      <a class="btn" href="../README.md">View legacy README</a>
+      <a class="btn btn-ghost" href="https://github.com/Hardik-S/leetcode-problems/tree/master/Week%207-19%20to%207-25" target="_blank" rel="noreferrer">Open in GitHub</a>
+    </div>
+  </header>
+
+  <main class="panel">
+    <section class="toolbar">
+      <label class="control">
+        <span>Search</span>
+        <input id="searchInput" type="search" placeholder="Find by problem number, title, tags, notes..." />
+      </label>
+      <label class="control">
+        <span>Difficulty</span>
+        <select id="difficultyFilter">
+          <option value="all">All</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <div id="summary" class="summary" aria-live="polite">Loading problems…</div>
+    </section>
+
+    <section id="stats" class="stats" aria-live="polite"></section>
+    <section id="problemGrid" class="grid"></section>
+    <p id="emptyState" class="empty hidden">No problems match your filters.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
